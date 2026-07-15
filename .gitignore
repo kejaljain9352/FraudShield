@@ -1,0 +1,14 @@
+# Ignore Python virtual environment and installed packages
+Scripts/
+Lib/
+*.egg-info/
+*.dist-info/
+__pycache__/
+*.pyc
+
+# Ignore OS metadata
+.DS_Store
+Thumbs.db
+
+# Ignore notebooks and temporary files
+*.ipynb_checkpoints/

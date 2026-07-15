@@ -1,0 +1,4 @@
+event_time,customer_id,merchant_id,amount,device_id,entry_mode,country,label
+2025-01-01 12:30:00,C001,M001,250.50,D001,chip,IN,0
+2025-01-01 13:15:00,C002,M002,1200.00,D002,swipe,US,1
+2025-01-01 14:00:00,C003,M001,75.00,D003,online,IN,0
